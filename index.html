@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Оформлення замовлення</title>
+
+ <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>TechShop</h1>
+
+    <nav>
+      <a href="index.html">Головна</a>
+      <a href="lab.html">Замовлення</a>
+    </nav>
+  </header>
+
+  <main>
+
+    <h2>Оформлення замовлення</h2>
+
+    <form action="#" method="POST" class="checkout-form">
+
+      <fieldset>
+
+        <legend>Особисті дані</legend>
+
+        <div class="form-group">
+          <label for="fullName">ПІБ</label>
+
+          <input
+            type="text"
+            id="fullName"
+            name="fullName"
+        
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="email">Email</label>
+
+          <input
+            type="email"
+            id="email"
+            name="email"
+            required
+          >
+        </div>
+
+        <div class="form-group">
+          <label for="phone">Телефон</label>
+
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="+380991234567"
+            pattern="[\+]\d{12}"
+            required
+          >
+        </div>
+
+      </fieldset>
+
+      <fieldset>
+
+        <legend>Доставка</legend>
+
+        <input
+          type="radio"
+          id="nova"
+          name="delivery"
+          checked
+        >
+
+        <label for="nova">Нова Пошта</label>
+
+        <br><br>
+
+        <input
+          type="radio"
+          id="courier"
+          name="delivery"
+        >
+
+        <label for="courier">Кур'єр</label>
+
+        <br><br>
+
+        <label for="city">Місто</label>
+
+        <select id="city" name="city">
+
+          <option>Київ</option>
+          <option>Львів</option>
+          <option>Одеса</option>
+          <option>Кропивницький</option>
+
+
+        </select>
+
+      </fieldset>
+
+      <fieldset>
+
+        <legend>Коментар</legend>
+
+        <textarea
+          name="comment"
+          rows="4"
+          placeholder="Ваш коментар"
+        ></textarea>
+
+        <br><br>
+
+        <input
+          type="checkbox"
+          id="agree"
+          required
+        >
+
+        <label for="agree">
+          Я погоджуюсь з правилами магазину
+        </label>
+
+      </fieldset>
+
+      <button type="submit">
+        Підтвердити
+      </button>
+
+    </form>
+
+  </main>
+
+  <footer>
+    <p>2026 TechShop</p>
+  </footer>
+
+</body>
+</html>
